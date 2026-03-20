@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eid Mubarak Generator</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Arabic-style font -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌙 Eid Mubarak 🌙</h1>
+
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <br>
+
+        <button onclick="generateMessage()">Generate Wish</button>
+        <button onclick="getSalami()">Get Salami 🎁</button>
+
+        <div id="messageBox"></div>
+        <div id="salamiBox"></div>
+    </div>
+
+    <!-- Optional sound -->
+    <audio id="sound" src="https://www.fesliyanstudios.com/play-mp3/387"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
